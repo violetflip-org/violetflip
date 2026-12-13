@@ -1,0 +1,33 @@
+{
+  "network": "base-mainnet",
+  "chainId": 8453,
+  "rpcUrl": "https://mainnet.base.org",
+  "explorerUrl": "https://basescan.org",
+  "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "coordinator": "0xd5D517aBE5cF79B7e95eC98dB0f0277788aFF634",
+  "ticketPrice": "5000000",
+  "governance": "0x4efFfdC34622E7A2B083a850207aCe8C346131b7",
+  "guardian": "0x15ACd6A1Fb3EFd98d065DCE339bFbb395a1245CB",
+  "initialConfig": {
+    "treasuryA": "0x2948Fa0ce8dF09952B67206b4a41709B05F332dB",
+    "treasuryB": "0x63Cd0e4e0089dbC7A28f57e5946e174F9de38aa7",
+    "vrfSubscriptionId": "19473285524342855989170678848818978525644704794987723023907591531444152098517",
+    "vrfKeyHash": "0x00b81b5a830cb0a4009fbd8904de511e28631e62ce5ad231373d3cdad373ccab",
+    "vrfCallbackGasLimit": 250000,
+    "vrfRequestConfirmations": 5,
+    "vrfNativePayment": true,
+    "maxPendingEpochs": 4,
+    "maxActivePrincipal": "2000000000"
+  },
+  "coreAddress": "0x2f2534491b9475B7623F50D8eA3924AAEfd79aB0",
+  "referralVaultAddress": "0x5Fd091C08f7CF542E25f94050496941572963289",
+  "embedUrlTemplate": "https://violetflip.com/?embed=1&ref={partnerAddress}&theme=dark&lang=en",
+  "sdkUrl": "https://violetflip.com/sdk/violetflip-sdk.js",
+  "deployTxHash": "0x181cff8cfd4360bcb8b3755640986ace9e4644775bf0d4dfd7d19ea3e6ab3e53",
+  "deployBlockNumber": 67939394,
+  "deployer": "0x6Dad5Ba79C53eAf2c88b9cEe51de004862926986",
+  "rulesHash": "0x4caa51186829d25d48f954fa48b39d1f18ad83fb18f3b465a5abb943d3ced5f6",
+  "compilerVersion": "0.8.39+commit.ce47f2c8.Emscripten.clang",
+  "standardInputSha256": "2ee7c8dd5fb22b56ec2b11a9aa9b4d908e53e8fa5805eca1b2c5d69bc9585ebf",
+  "deployedAt": "2026-12-09T01:04:17.993Z"
+}
